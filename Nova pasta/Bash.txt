@@ -1,0 +1,5 @@
+$ git add .
+
+$ git commit -m "Arrumar estrutura de arquivos do projeto"
+
+$ git push -u origin

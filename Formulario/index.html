@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Formulário</title>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Formulário -->
+        <div class="formulario">
+            <h2>Preencha os Dados</h2>
+            <input type="text" class="campo-input" placeholder="Nome">
+            <input type="email" class="campo-input" placeholder="E-mail">
+            <input type="tel" class="campo-input" placeholder="Telefone">
+
+            
+        </div>
+
+
+        <!-- Dados pessoais -->
+        <div class="Pessoa">
+            <h2>Preencha os Dados</h2>
+            <input type="text" class="campo-input" placeholder="Idade">
+            <input type="text" class="campo-input" placeholder="Estado civil">
+            <input type="text" class="campo-input" placeholder="Profissão">
+
+           
+        </div>
+
+        <!-- Endereço -->
+        <div class="Endereco">
+            <h2>Preencha os Dados</h2>
+            <input type="text" class="campo-input" placeholder="Logradouro">
+            <input type="text" class="campo-input" placeholder="Bairro">
+            <input type="text" class="campo-input" placeholder="Número">
+            <input type="text" class="campo-input" placeholder="Cidade">
+            <input type="text" class="campo-input" placeholder="Estado">
+
+
+           <br><br>
+            <button onclick="mostrarDados()">Enviar</button>
+        </div>
+
+
+        <!-- Exibir resultado -->
+
+        <div class="resultado" id="resultado">
+            <h2>Dados Inseridos</h2>
+            <p>📌 <strong>Nome:</strong> <span id="nomeExibido"></span></p>
+            <p>📧 <strong>E-mail:</strong> <span id="emailExibido"></span></p>
+            <p>📞 <strong>Telefone:</strong> <span id="telefoneExibido"></span></p>
+            <hr>
+            <h2>Dados Pessoasis</h2>
+            <p>📅 <strong>Idade:</strong> <span id="idadeExibido"></span></p>
+            <p>💏 <strong>Estado Civil:</strong> <span id="estadoCivilExibido"></span></p>
+            <p>👷 <strong>Profissão:</strong> <span id="profissaoExibido"></span></p>
+            <hr>
+            <h2>Endereço</h2>
+            <p>🏞️ <strong>Logradouro:</strong> <span id="logradouroExibido"></span></p>
+            <p>🗺️ <strong>Bairro:</strong> <span id="bairroExibido"></span></p>
+            <p>🔢 <strong>Número:</strong> <span id="numeroExibido"></span></p>
+            <p>🏙️ <strong>Cidade:</strong> <span id="cidadeExibido"></span></p>
+            <p>🌆 <strong>Estado:</strong> <span id="estadoExibido"></span></p>
+            <hr>
+            
+
+
+
+        </div>
+     
+
+        <script src="script.js"></script>
+    </div>
+
+</body>
+
+</html>

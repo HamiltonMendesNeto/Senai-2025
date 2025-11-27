@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BioMatic Systems</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #ffffff;
+        margin: 0;
+        padding: 0;
+        position: relative;
+        min-height: 100vh;
+    }
+    header {
+        background-color: #2d6a4f;
+        color: white;
+        padding: 15px;
+        font-size: 1.5em;
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    header img {
+        width: 25px;
+    }
+
+    /* Contêiner principal */
+    .container {
+        position: relative;
+        max-width: 1200px;
+        margin: auto;
+        padding: 20px;
+        min-height: 500px;
+    }
+
+    /* Texto à esquerda */
+    .text-section {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 50%;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+    .box {
+        background-color: #f1f1f1;
+        border-radius: 12px;
+        padding: 18px;
+        margin-bottom: 20px;
+        box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+    }
+    .box h2 {
+        color: #2d6a4f;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 1.2em;
+        margin-bottom: 8px;
+    }
+    .box h2 img {
+        width: 20px;
+    }
+    .box p {
+        font-size: 0.98em;
+        line-height: 1.6em;
+        text-align: justify;
+        color: #333;
+    }
+
+    /* Imagens à direita */
+    .images {
+        position: absolute;
+        right: 0;
+        top: 0;
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+    .images img {
+        width: 90%;
+        max-width: 320px;
+       
+    }
+
+    /* Responsivo para celular */
+    @media (max-width: 768px) {
+        .text-section, .images {
+            position: relative;
+            width: 100%;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <img src="https://img.icons8.com/ios-filled/50/ffffff/plant-under-sun.png" alt="Ícone Planta">
+    BioMatic Systems
+</header>
+
+<div class="container">
+
+    <!-- Texto à esquerda -->
+    <div class="text-section">
+        <div class="box">
+            <h2>
+                <img src="https://img.icons8.com/ios-filled/50/2d6a4f/plant-under-sun.png" alt="Ícone Planta">
+                BioMatic Systems
+            </h2>
+            <p>
+                O BioMaticSystems é um projeto que usa tecnologia para otimizar a agricultura. 
+                Com uma horta de alfaces, o objetivo é coletar dados como umidade do solo, temperatura ambiente, 
+                luminosidade e condições climáticas.
+            </p>
+        </div>
+        <div class="box">
+            <p>
+                Com essas informações, será possível automatizar o sistema de irrigação, garantindo o uso eficiente 
+                da água e o crescimento saudável das plantas.
+            </p>
+        </div>
+    </div>
+
+    <div class="images">
+        <img src="./img/image1.png" alt="Imagem da horta 1">
+        <img src="./img/image2.png" alt="Imagem da horta 2">
+    </div>
+
+</div>
+
+</body>
+</html>

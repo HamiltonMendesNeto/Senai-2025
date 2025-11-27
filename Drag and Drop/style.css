@@ -1,0 +1,98 @@
+*{
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(90deg, rgb(0, 0, 0), hsl(0, 0%, 44%));
+}
+.kanban {
+
+    display: flex;
+    gap: 14px;
+    padding: 24px;
+    width: 100%;
+    height: 90vh;
+    overflow-x: auto;
+
+}
+.kanban-column{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    height: 100%;
+    overflow-y: auto;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: opx 10px 15px -3px rgba(0, 0, 0, 0.1);
+    padding: 12px;
+    overflow: hidden;
+    position: relative;
+    min-width: 252px;
+
+}
+.kanban-column::after {
+    position: absolute;
+    content: '';
+    height: 5px;
+    width: 100%;
+    top: 0;
+    left: 0;
+
+}
+.kanban-column[data-id="1"]::after {
+    background-color: rgba(255, 0, 0, 0.727);
+}
+
+.kanban-column[data-id="2"]::after {
+    background-color: rgba(8, 0, 255, 0.601);
+}
+
+.kanban-column[data-id="3"]::after {
+    background-color: rgba(111, 255, 0, 0.432);
+}
+.kanban-title  {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.kanban-title h2 {
+    font-size: 18px;
+    color: rgb(90, 90, 90);
+    font-weight: 600;
+}
+
+.kanban-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    height: 100%;
+    overflow-y: auto;
+    overflow: hidden;
+}
+
+.kanban-card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0px 5px 5px 3px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+}
+.dregging {
+    opacity: 0.5;
+}
+.cards-hover {
+    background-color: rgba(182, 182, 182, 0.211);
+    border-radius: 8px;
+}
+
